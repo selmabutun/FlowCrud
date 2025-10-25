@@ -1,0 +1,12 @@
+D:\ISYAZILIM\MainProject\FlowCRUD\SecurityLayer\bin\Release\net9.0\SecurityLayer.deps.json
+D:\ISYAZILIM\MainProject\FlowCRUD\SecurityLayer\bin\Release\net9.0\SecurityLayer.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\SecurityLayer\bin\Release\net9.0\SecurityLayer.pdb
+D:\ISYAZILIM\MainProject\FlowCRUD\SecurityLayer\obj\Release\net9.0\SecurityLayer.csproj.AssemblyReference.cache
+D:\ISYAZILIM\MainProject\FlowCRUD\SecurityLayer\obj\Release\net9.0\SecurityLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\ISYAZILIM\MainProject\FlowCRUD\SecurityLayer\obj\Release\net9.0\SecurityLayer.AssemblyInfoInputs.cache
+D:\ISYAZILIM\MainProject\FlowCRUD\SecurityLayer\obj\Release\net9.0\SecurityLayer.AssemblyInfo.cs
+D:\ISYAZILIM\MainProject\FlowCRUD\SecurityLayer\obj\Release\net9.0\SecurityLayer.csproj.CoreCompileInputs.cache
+D:\ISYAZILIM\MainProject\FlowCRUD\SecurityLayer\obj\Release\net9.0\SecurityLayer.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\SecurityLayer\obj\Release\net9.0\refint\SecurityLayer.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\SecurityLayer\obj\Release\net9.0\SecurityLayer.pdb
+D:\ISYAZILIM\MainProject\FlowCRUD\SecurityLayer\obj\Release\net9.0\ref\SecurityLayer.dll

@@ -1,0 +1,107 @@
+.announcement-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  background-color: #f9f9f9;
+  width: 1000px;
+  height: 1000px;
+}
+
+.ann-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  max-width: 1000px;
+  width: 100%;
+}
+
+.ann-card__header {
+  margin-bottom: 20px;
+}
+
+.ann-card__title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #6a1b9a;
+  display: flex;
+  align-items: center;
+}
+
+.emoji {
+  margin-right: 8px;
+  font-size: 1.6rem;
+}
+
+.ann-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ann-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap; /* Dar ekranda alt satıra düşsün */
+}
+
+.ann-field {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 100%; /* Her alan satırın tamamını kaplar */
+}
+
+.ann-label {
+  font-weight: bold;
+  color: #6a1b9a;
+  margin-bottom: 5px;
+}
+
+.ann-input,
+.ann-date,
+.ann-textarea {
+  background-color: #f5d8f5;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  width: 100%; /* Satırı tamamen kaplasın */
+  box-sizing: border-box;
+}
+
+.ann-textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.ann-actions {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.btn.btn-primary {
+  background-color: #8e24aa;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn.btn-primary:hover {
+  background-color: #6a1b9a;
+}
+.success {
+  background-color: #f3e5f5; /* Açık mor arka plan */
+  color: #6a1b9a;            /* Mor yazı rengi */
+  border: 1px solid #6a1b9a; /* Mor çerçeve */
+}
+
+.error {
+  background-color: #ffe6e6; /* Açık kırmızı arka plan */
+  color: #a10000;            /* Koyu kırmızı yazı */
+  border: 1px solid #a10000; /* Koyu kırmızı çerçeve */
+}

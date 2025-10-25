@@ -1,0 +1,58 @@
+<div class="activity-wrapper">
+  <div class="card">
+    <div class="card-header">
+      <h3>🎯 Activity Manager</h3>
+    </div>
+
+    <div class="card-body">
+      <form (ngSubmit)="save()" class="form-grid">
+        <div class="field full">
+          <label>Name</label>
+          <input
+            type="text"
+            [(ngModel)]="selected.name"
+            name="name"
+            placeholder="Activity name"
+            required />
+        </div>
+
+        <div class="field full">
+          <label>Date</label>
+          <input
+            type="date"
+            [(ngModel)]="selectedDateStr"
+            name="date"
+            required />
+        </div>
+
+        <div class="field full">
+          <label>Place</label>
+          <input
+            type="text"
+            [(ngModel)]="selected.place"
+            name="place"
+            placeholder="Location / Place"
+            required />
+        </div>
+
+        <div class="field full">
+          <label>Image URL</label>
+          <input
+            type="url"
+            [(ngModel)]="selected.imageurl"
+            name="imageurl"
+            placeholder="/assets/..." />
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn primary">
+            {{ isEditing() ? 'Save' : 'Save' }}
+          </button>
+        </div>
+
+        <div *ngIf="message" class="message" [class.success]="isSuccess" [class.error]="!isSuccess">
+      {{ message }}
+    </div>
+      </form>
+  </div>
+</div>

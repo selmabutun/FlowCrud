@@ -1,0 +1,43 @@
+<div class="wrapper">
+  <div class="form-card">
+    <h2 class="title">
+      🎓 <span>Education Manager</span>
+    </h2>
+
+    <form (ngSubmit)="save()" class="form">
+      <label>
+        <span>Name</span>
+        <input type="text" [(ngModel)]="selected.name" name="name"
+               placeholder="Course / Training Name" required />
+      </label>
+
+
+        <label>
+          <span>Date</span>
+          <input type="date" [(ngModel)]="selected.date" name="date" required />
+        </label>
+
+
+           <label>
+          <span>Category</span>
+          <input type="text" [(ngModel)]="selected.category" name="category"
+                 placeholder="Category" required />
+        </label>
+
+      <label>
+        <span>Username</span>
+        <input type="text" [(ngModel)]="selected.username" name="Username"
+               placeholder="Username" required />
+      </label>
+
+      <div class="actions">
+        <button type="submit" class="btn primary">
+          {{ isEditing() ? 'Update' : 'Save' }}
+        </button>
+      </div>
+        <div *ngIf="message" class="message" [class.success]="isSuccess" [class.error]="!isSuccess">
+      {{ message }}
+    </div>
+    </form>
+  </div>
+</div>

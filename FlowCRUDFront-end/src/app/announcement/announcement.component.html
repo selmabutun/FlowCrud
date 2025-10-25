@@ -1,0 +1,35 @@
+<div class="announcement-wrapper">
+  <div class="ann-card">
+    <div class="ann-card__header">
+      <h2 class="ann-card__title"><span class="emoji">🔔</span> Announcement</h2>
+    </div>
+
+    <div class="ann-card__body">
+      <form class="ann-form">
+        <div class="ann-field">
+          <label class="ann-label">Title</label>
+          <input class="ann-input" [(ngModel)]="selectedAnnouncement.title" placeholder="Title" />
+        </div>
+
+        <div class="field full">
+          <div class="ann-field ">
+            <label class="ann-label">Image Url</label>
+            <input class="ann-input"  [(ngModel)]="selectedAnnouncement.imageurl" placeholder="/assets/..." />
+          </div>
+        </div>
+
+        <div class="ann-field">
+          <label class="ann-label">Description</label>
+          <textarea class="ann-textarea" [(ngModel)]="selectedAnnouncement.description" placeholder="Write announcement..."></textarea>
+        </div>
+
+        <div class="ann-actions">
+          <button type="button" class="btn btn-primary" (click)="save()">Save</button>
+        </div>
+        <div *ngIf="message" class="message" [class.success]="isSuccess" [class.error]="!isSuccess">
+      {{ message }}
+    </div>
+      </form>
+    </div>
+  </div>
+</div>

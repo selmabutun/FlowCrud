@@ -1,0 +1,45 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  background-color: #f7f7f7;
+}
+
+.sidebar {
+  width: 240px;
+  background-color: #fafafa;
+  padding: 20px;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+  width: 100%;
+  margin-bottom: -40px;
+}
+
+.sidebar nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f3e5f5;
+  color: #6a1b9a;
+  font-weight: bold;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+  background-color: #ce93d8;
+}
+
+.content {
+  flex: 1;
+  padding: 40px;
+}
+
+
+
+

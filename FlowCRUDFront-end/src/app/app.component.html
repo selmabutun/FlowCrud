@@ -1,0 +1,44 @@
+<div class="layout">
+  <aside class="sidebar">
+    <img src="assets/isyazilim-logo.png" alt="Logo" class="logo" />
+
+    <nav>
+      <a routerLink="/add-user" routerLinkActive="active">
+        <span class="icon">➕</span> Add User
+      </a>
+      <a routerLink="/list-users" routerLinkActive="active">
+        <span class="icon">📝</span> List Users
+      </a>
+      <a routerLink="/add-activity" routerLinkActive="active">
+        <span class="icon">➕</span> Add Activity
+      </a>
+      <a routerLink="/list-activity" routerLinkActive="active">
+        <span class="icon">📝</span> List Activity
+      </a>
+      <a routerLink="/add-announcement" routerLinkActive="active">
+        <span class="icon">➕</span> Add Announcement
+      </a>
+      <a routerLink="/list-announcement" routerLinkActive="active">
+        <span class="icon">📝</span> List Announcement
+      </a>
+      <a routerLink="/add-education" routerLinkActive="active">
+        <span class="icon">➕</span> Add Education
+      </a>
+       <a routerLink="/list-education" routerLinkActive="active">
+        <span class="icon">📝</span> List Education
+      </a>
+      <a routerLink="/add-project" routerLinkActive="active">
+        <span class="icon">➕</span> Add Project
+      </a>
+      <a routerLink="/list-project" routerLinkActive="active">
+        <span class="icon">📝</span> List Project
+        </a>
+    </nav>
+  </aside>
+
+  <main class="content">
+    <router-outlet></router-outlet>
+  </main>
+</div>
+
+

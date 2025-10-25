@@ -1,0 +1,124 @@
+<div class="page">
+
+
+  <!-- content -->
+  <main class="card">
+    <div class="toolbar">
+      <h2>Projects</h2>
+
+      <div class="tools">
+        <input
+          type="search"
+          placeholder="Search by projectname,projectgroup or projeusers"
+          (input)="onSearch($any($event.target).value)"
+          aria-label="Search projects" />
+
+        <div class="selects">
+          <label class="select">
+            <span>Sort</span>
+            <select [ngModel]="sortKey" (ngModelChange)="onSortKey($event)">
+              <option value="projectname">Project Name</option>
+              <option value="projectgroup">Project Group</option>
+              <option value="projectusers">Project Users</option>
+            </select>
+          </label>
+
+          <button class="ghost" type="button" (click)="toggleSortDir()" [title]="sortDir">
+            {{ sortDir === 'asc' ? '▲' : '▼' }}
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- list -->
+    <div *ngIf="!loading && total > 0" class="list">
+      <div class="row" *ngFor="let u of view; trackBy: trackById">
+        <div class="left">
+          <div class="avatar">{{ (u.projectname || u.projectgroup ||  u.projectusers || '?').charAt(0).toUpperCase() }}</div>
+          <div class="meta">
+            <div class="projectname">{{ u.projectname }}</div>
+            <div class="projectgroup">{{ u.projectgroup }}</div>
+            <div class="projectusers">{{ u.projectusers }}</div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="secondary" (click)="onUpdate(u)">Update</button>
+<button class="danger" type="button"
+        (click)="openDelete(u); $event.stopPropagation()">
+  Delete
+</button>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- empty / loading -->
+    <div *ngIf="loading" class="empty">Loading…</div>
+    <div *ngIf="!loading && total === 0" class="empty">No projects found.</div>
+    <div *ngIf="error" class="error">{{ error }}</div>
+
+    <!-- pagination -->
+    <div *ngIf="!loading && total > 0" class="pager">
+      <div class="info">
+        Showing <strong>{{ shownFrom }}</strong>–<strong>{{ shownTo }}</strong> of <strong>{{ total }}</strong>
+      </div>
+
+      <div class="buttons">
+        <button class="ghost" (click)="gotoPage(1)" [disabled]="page === 1">« First</button>
+        <button class="ghost" (click)="prev()" [disabled]="page === 1">‹ Prev</button>
+        <span class="page-number">Page {{ page }} / {{ totalPages }}</span>
+        <button class="ghost" (click)="next()" [disabled]="page === totalPages">Next ›</button>
+        <button class="ghost" (click)="gotoPage(totalPages)" [disabled]="page === totalPages">Last »</button>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- ========= UPDATE MODAL ========= -->
+<div class="modal-backdrop" *ngIf="showModal" (click)="cancelUpdate()"></div>
+
+<div class="modal" *ngIf="showModal" (click)="cancelUpdate()" role="dialog" aria-modal="true">
+  <div class="modal-card" (click)="$event.stopPropagation()">
+    <h2>Update Project</h2>
+
+    <div class="form" *ngIf="editingProject">
+      <label>
+        <span>Project Name</span>
+        <input id="projectnameInput" [(ngModel)]="editingProject.projectname" placeholder="Project Name" autocomplete="off" />
+      </label>
+
+      <label>
+        <span>Project Group</span>
+        <input [(ngModel)]="editingProject.projectgroup" type="text" placeholder="Project Group" autocomplete="off" />
+      </label>
+
+      <label>
+        <span>Project Users</span>
+        <input [(ngModel)]="editingProject.projectusers" type="text" placeholder="Project Users" autocomplete="off" />
+      </label>
+    </div>
+    <div class="modal-actions">
+      <button class="ghost" type="button" (click)="cancelUpdate()">Cancel</button>
+      <button class="primary" type="button" [disabled]="saving" (click)="saveUpdate()">
+        {{ saving ? 'Updating…' : 'Update' }}
+      </button>
+    </div>
+  </div>
+</div>
+<!-- ========= DELETE CONFIRM MODAL ========= -->
+<div class="modal-backdrop" *ngIf="showDeleteConfirm" (click)="cancelDelete()"></div>
+
+<div class="modal" *ngIf="showDeleteConfirm" (click)="cancelDelete()" role="dialog" aria-modal="true" aria-labelledby="delTitle">
+  <div class="modal-card" (click)="$event.stopPropagation()">
+    <h2 id="delTitle">Delete project?</h2>
+    <p class="muted">This action cannot be undone.</p>
+
+    <div class="modal-actions">
+      <button class="ghost" type="button" (click)="cancelDelete()">Cancel</button>
+      <button class="danger" type="button" [disabled]="deleting" (click)="confirmDelete()">
+        {{ deleting ? 'Deleting…' : 'Delete' }}
+      </button>
+    </div>
+  </div>
+</div>

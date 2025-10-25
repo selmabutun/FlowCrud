@@ -1,0 +1,15 @@
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\bin\Release\net9.0\ModelDTO.deps.json
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\bin\Release\net9.0\ModelDTO.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\bin\Release\net9.0\ModelDTO.pdb
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\bin\Release\net9.0\Entities.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\bin\Release\net9.0\Entities.pdb
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\obj\Release\net9.0\ModelDTO.csproj.AssemblyReference.cache
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\obj\Release\net9.0\ModelDTO.GeneratedMSBuildEditorConfig.editorconfig
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\obj\Release\net9.0\ModelDTO.AssemblyInfoInputs.cache
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\obj\Release\net9.0\ModelDTO.AssemblyInfo.cs
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\obj\Release\net9.0\ModelDTO.csproj.CoreCompileInputs.cache
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\obj\Release\net9.0\ModelDTO.csproj.Up2Date
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\obj\Release\net9.0\ModelDTO.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\obj\Release\net9.0\refint\ModelDTO.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\obj\Release\net9.0\ModelDTO.pdb
+D:\ISYAZILIM\MainProject\FlowCRUD\ModelDTO\obj\Release\net9.0\ref\ModelDTO.dll

@@ -1,0 +1,99 @@
+<div class="page">
+  <h1 class="title">Activity Manager</h1>
+
+  <!-- durumlar -->
+  <div *ngIf="loading" class="state">Loading…</div>
+  <div *ngIf="!loading && error" class="state error">{{ error }}</div>
+  <div *ngIf="!loading && !error && activities.length === 0" class="state">No activities found.</div>
+
+  <!-- grid -->
+  <div *ngIf="!loading && activities.length > 0" class="grid">
+    <article class="card" *ngFor="let a of activities; trackBy: trackByKey">
+      <div class="media">
+        <img [src]="a.imageurl || a.imageUrl"
+             (error)="onImgError($event)"
+             alt="{{ a.name || 'Activity' }}" />
+      </div>
+
+      <div class="content">
+        <h2 class="name">{{ a.name }}</h2>
+
+        <div class="meta">
+          <div class="row">
+            <span class="icon">📅</span>
+            <span>{{ a.date | date:'MMM d, y' }}</span>
+          </div>
+          <div class="row">
+            <span class="icon">📍</span>
+            <span>{{ a.place }}</span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn" (click)="openUpdate(a, $event)">Update</button>
+          <button type="button" class="btn danger" (click)="openDelete(a, $event)">Delete</button>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- UPDATE MODAL -->
+  <div class="backdrop" *ngIf="showModal" (click)="cancelUpdate($event)"></div>
+
+  <div class="modal" *ngIf="showModal" role="dialog" aria-modal="true" (click)="cancelUpdate($event)">
+    <div class="modal-card" (click)="$event.stopPropagation()">
+      <h3>Update Activity</h3>
+
+      <div class="form" *ngIf="editingActivity">
+        <label class="field">
+          <span class="label">Title</span>
+          <input class="control" [(ngModel)]="editingActivity.name" placeholder="Activity title" />
+        </label>
+
+        <label class="field">
+          <span class="label">Date</span>
+          <input class="control" [(ngModel)]="editingActivity.date" type="date" placeholder="gg . aa . yyyy" />
+        </label>
+
+        <label class="field">
+          <span class="label">Place</span>
+          <input class="control" [(ngModel)]="editingActivity.place" placeholder="Place" />
+        </label>
+
+        <label class="field">
+          <span class="label">Image URL</span>
+          <input class="control" [(ngModel)]="editingActivity['imageurl']" placeholder="./assets/…" />
+        </label>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn ghost" type="button" (click)="cancelUpdate($event)">Cancel</button>
+        <button class="btn" type="button" (click)="saveUpdate($event)">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- DELETE MODAL -->
+  <div class="backdrop" *ngIf="showDeleteModal" (click)="cancelDelete($event)"></div>
+
+  <div class="modal" *ngIf="showDeleteModal" role="dialog" aria-modal="true" (click)="cancelDelete($event)">
+    <div class="modal-card" (click)="$event.stopPropagation()">
+      <h3>Delete Activity</h3>
+
+      <div class="form" *ngIf="deletingActivity">
+        <p class="confirm-text">
+          Are you sure you want to delete
+          <strong>{{ deletingActivity?.name }}</strong>?
+        </p>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn ghost" type="button" (click)="cancelDelete($event)">Cancel</button>
+        <button class="btn danger" type="button" (click)="confirmDelete($event)"
+                [disabled]="busyId === idOf(deletingActivity)">
+          {{ busyId === idOf(deletingActivity) ? 'Deleting…' : 'Delete' }}
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

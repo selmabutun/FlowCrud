@@ -1,0 +1,17 @@
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\bin\Release\net9.0\LogLayer.deps.json
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\bin\Release\net9.0\LogLayer.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\bin\Release\net9.0\LogLayer.pdb
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\bin\Release\net9.0\Entities.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\bin\Release\net9.0\ModelDTO.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\bin\Release\net9.0\ModelDTO.pdb
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\bin\Release\net9.0\Entities.pdb
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\obj\Release\net9.0\LogLayer.csproj.AssemblyReference.cache
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\obj\Release\net9.0\LogLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\obj\Release\net9.0\LogLayer.AssemblyInfoInputs.cache
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\obj\Release\net9.0\LogLayer.AssemblyInfo.cs
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\obj\Release\net9.0\LogLayer.csproj.CoreCompileInputs.cache
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\obj\Release\net9.0\LogLayer.csproj.Up2Date
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\obj\Release\net9.0\LogLayer.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\obj\Release\net9.0\refint\LogLayer.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\obj\Release\net9.0\LogLayer.pdb
+D:\ISYAZILIM\MainProject\FlowCRUD\LogLayer\obj\Release\net9.0\ref\LogLayer.dll

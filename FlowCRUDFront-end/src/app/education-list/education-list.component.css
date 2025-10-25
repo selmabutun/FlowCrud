@@ -1,0 +1,77 @@
+
+
+/* card */
+.card { background:#fff; border-radius:20px; box-shadow:0 8px 30px rgba(83,35,152,.12); padding:24px; }
+.toolbar { display:flex; align-items:center; justify-content:space-between; margin-bottom:16px; }
+.toolbar h2 { font-size:34px; color:#5a2ea6; margin:0; }
+.tools { display:flex; align-items:center; gap:12px; }
+.tools input[type="search"] { width:320px; height:38px; border:1px solid #e5e1f7; border-radius:12px; padding:0 12px; outline:none; }
+.selects { display:flex; align-items:center; gap:8px; }
+.select { display:flex; align-items:center; gap:6px; color:#6b6b6b; }
+.select select { height:36px; border:1px solid #e5e1f7; border-radius:10px; padding:0 10px; }
+
+/* list rows */
+.list { display:flex; flex-direction:column; gap:12px; }
+.row { display:flex; align-items:center; justify-content:space-between; background:#f9f7ff; border:1px solid #efe8ff; border-radius:16px; padding:14px 16px; }
+.left { display:flex; align-items:center; gap:12px; }
+.avatar { width:44px; height:44px; border-radius:50%; background:#e7dbff; display:grid; place-items:center; color:#5a2ea6; font-weight:700; }
+.meta .name { font-weight:700; color:#2a2a2a; }
+.meta .email { color:#7a7a7a; font-size:13px; }
+
+/* buttons */
+button { border:none; cursor:pointer; }
+.ghost { background:#ffffff; border:1px solid #e5e1f7; padding:8px 12px; border-radius:10px; }
+.secondary { background:#7b3fe4; color:#fff; padding:8px 16px; border-radius:14px; }
+.danger { background:#5a2ea6; color:#fff; padding:8px 16px; border-radius:14px; margin-left:8px; }
+.ghost[disabled], .secondary[disabled], .danger[disabled] { opacity:.5; cursor:not-allowed; }
+
+/* pager */
+.pager { margin-top:18px; display:flex; align-items:center; justify-content:space-between; }
+.pager .buttons { display:flex; align-items:center; gap:8px; }
+.page-number { color:#5a2ea6; font-weight:600; }
+
+/* empty / error */
+.empty { text-align:center; color:#7a7a7a; padding:24px 0; }
+.error { color:#b00020; text-align:center; padding:8px 0; }
+
+/* ===== MODAL ===== */
+.modal-backdrop{
+  position:fixed; inset:0;
+  background:rgba(0,0,0,.25);
+  backdrop-filter:saturate(120%) blur(2px);
+  z-index:90;
+}
+.modal{
+  position:fixed; inset:0;
+  display:grid; place-items:center;
+  z-index:100;
+}
+.modal-card{
+  width:min(720px, 92vw);
+  background:#fff;
+  border-radius:20px;
+  box-shadow:0 20px 60px rgba(83,35,152,.25);
+  padding:24px;
+}
+.modal-card h2{
+  margin:0 0 14px 0;
+  color:#5a2ea6;
+  font-size:26px;
+}
+.modal-card .form{
+  display:flex; flex-direction:column; gap:14px;
+}
+.modal-card .form label{ display:flex; flex-direction:column; gap:6px; }
+.modal-card .form input{
+  height:40px; border:1px solid #e5e1f7; border-radius:12px; padding:0 12px; background:#f3e9ff52;
+}
+.modal-actions{
+  margin-top:18px; display:flex; gap:10px; justify-content:flex-end;
+}
+.modal-actions .ghost{
+  background:#fff; border:1px solid #e5e1f7; padding:10px 16px; border-radius:12px;
+}
+.modal-actions .primary{
+  background:#7b3fe4; color:#fff; padding:10px 18px; border:none; border-radius:12px; cursor:pointer;
+}
+.modal-actions .primary[disabled]{ opacity:.6; cursor:not-allowed; }

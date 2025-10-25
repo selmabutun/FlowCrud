@@ -1,0 +1,32 @@
+<div class="page">
+  <div class="card">
+    <h2>Add User</h2>
+
+    <div class="form">
+      <label>
+        <span>Full Name</span>
+        <input [(ngModel)]="selectedUser.username" placeholder="Full Name" autocomplete="off" />
+      </label>
+
+      <label>
+        <span>Email</span>
+        <input [(ngModel)]="selectedUser.email" type="email" placeholder="Email" autocomplete="off" />
+      </label>
+
+      <label>
+        <span>Password</span>
+        <input [(ngModel)]="selectedUser.password" type="password" placeholder="Password" autocomplete="new-password" />
+      </label>
+    </div>
+
+    <div class="actions">
+      <button class="primary" [disabled]="saving" (click)="save()">
+        {{ saving ? 'Saving...' : 'Save' }}
+      </button>
+    </div>
+   <div *ngIf="message" class="message" [class.success]="isSuccess" [class.error]="!isSuccess">
+      {{ message }}
+    </div>
+
+  </div>
+</div>

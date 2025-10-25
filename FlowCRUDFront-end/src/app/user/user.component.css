@@ -1,0 +1,64 @@
+.card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: auto;
+}
+
+.card h2 {
+  color: #6a1b9a;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: none;
+  background-color: #f3e5f5;
+}
+
+button {
+  background-color: #6a1b9a;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #8e24aa;
+}
+
+/* Başarı ve hata mesajı stilleri */
+.message {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 500;
+  text-align: center;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.success {
+  background-color: #f3e5f5; /* Açık mor arka plan */
+  color: #6a1b9a;            /* Mor yazı rengi */
+  border: 1px solid #6a1b9a; /* Mor çerçeve */
+}
+
+.error {
+  background-color: #ffe6e6; /* Açık kırmızı arka plan */
+  color: #a10000;            /* Koyu kırmızı yazı */
+  border: 1px solid #a10000; /* Koyu kırmızı çerçeve */
+}
+
+/* Mesaj animasyonu */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}

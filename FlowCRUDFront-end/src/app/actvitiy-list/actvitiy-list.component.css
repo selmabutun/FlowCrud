@@ -1,0 +1,191 @@
+/* page */
+.page {
+  max-width: 1200px;
+  margin: 28px auto;
+  padding: 0 16px 48px;
+}
+.title {
+  font-size: clamp(22px, 3vw, 28px);
+  font-weight: 800;
+  color: #6a1b9a;
+  margin: 0 0 18px;
+}
+
+/* states */
+.state {
+  margin: 24px 0;
+  padding: 14px 16px;
+  background: #f4f2f8;
+  border: 1px solid #e6e1ee;
+  border-radius: 12px;
+  color: #3e2c59;
+}
+.state.error {
+  background: #fff5f5;
+  border-color: #ffd4d4;
+  color: #a3122c;
+}
+
+/* grid: her satırda 5 kart */
+.grid {
+  display: grid;
+  gap: 22px;
+  grid-template-columns: repeat(5, 1fr);
+}
+
+/* card */
+.card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(44, 22, 71, .08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(44, 22, 71, .12);
+}
+
+/* image */
+.media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #eee;
+}
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* content */
+.content {
+  padding: 14px 16px 16px;
+  display: grid;
+  gap: 12px;
+}
+.name {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: #2e1b45;
+}
+
+/* meta */
+.meta {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  color: #5a4a6a;
+}
+.meta .row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.icon {
+  width: 18px;
+  display: inline-flex;
+  justify-content: center;
+}
+
+/* actions */
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+.btn {
+  appearance: none;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-weight: 700;
+  background: #7b1fa2;
+  color: #fff;
+  cursor: pointer;
+  transition: filter .2s ease, transform .02s ease;
+}
+.btn:hover { filter: brightness(1.1); }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: .6; cursor: not-allowed; }
+.btn.danger { background: #8b1e8f; }
+.btn.ghost { background: transparent; color: #7b1fa2; border: 2px solid #e6d9f0; }
+
+/* backdrop + modal layout */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(21, 12, 32, .45);
+  backdrop-filter: blur(2px);
+  z-index: 20;
+}
+.modal {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  z-index: 30;
+  padding: 20px;
+}
+
+/* modal card (ikinci görsel stili) */
+.modal-card {
+  width: min(640px, 95vw);  /* genişletildi */
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(44, 22, 71, .25);
+  padding: 22px;           /* ferah padding */
+  display: grid;
+  gap: 16px;
+}
+.modal-card h3 {
+  margin: 0 0 4px;
+  font-weight: 800;
+  color: #6a1b9a; /* mor başlık */
+}
+
+/* form (etiket üstte, input altta) */
+.form { display: grid; gap: 16px; }
+
+.field { display: flex; flex-direction: column; gap: 6px; }
+
+.label { font-size: 13px; font-weight: 600; color: #6b5a7d; }
+
+.control {
+  display: block;
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #e8e1f0;
+  border-radius: 12px;
+  background: #faf8fd;
+  outline: none;
+  font: inherit;
+  color: #2e1b45;
+}
+.control:focus {
+  border-color: #b089d9;
+  box-shadow: 0 0 0 3px rgba(176,137,217,.25);
+}
+.control::placeholder { color: #9a8bb1; }
+.control[type="date"] { padding-right: 36px; }
+
+/* delete onay metni */
+.confirm-text {
+  font-size: 15px;
+  color: #4a3a5d;
+  line-height: 1.4;
+}
+
+/* modal actions (sağda butonlar) */
+.modal-actions {
+  margin-top: 4px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

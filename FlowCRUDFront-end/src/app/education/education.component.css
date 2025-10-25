@@ -1,0 +1,131 @@
+:host {
+  display: block;
+  --purple: #6a1b9a;
+  --purple-100: #f4e1f6;
+  --ink: #fff;
+  --text: #1f2130;
+  --ring: rgba(106, 27, 154, .18);
+  --shadow: 0 22px 60px rgba(20, 16, 50, .08);
+}
+
+.wrapper {
+  max-width: 760px;
+  margin: 28px auto;
+  padding: 0 20px;
+  color: var(--text);
+}
+
+.form-card {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  padding: 24px 28px;
+  width: 1000px;
+  height:550px;
+}
+
+.title {
+  margin: 0 0 20px;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--purple);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.form {
+  display: grid;
+  gap: 18px;
+}
+
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-weight: 700;
+  color: var(--purple);
+}
+
+input,
+textarea {
+  width: 100%;
+  border: none;
+  border-radius: 16px;
+  background: var(--purple-100);
+  padding: 14px 16px;
+  font-size: 16px;
+  color: var(--text);
+  outline: none;
+  transition: box-shadow .15s ease;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+  box-shadow: 0 0 0 3px var(--ring);
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 2px;
+}
+
+.btn {
+  border: 0;
+  height: 44px;
+  padding: 0 20px;
+  border-radius: 14px;
+  font-weight: 800;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform .06s ease, opacity .2s ease;
+}
+
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+
+.primary {
+  background: var(--purple);
+  color: var(--ink);
+}
+
+@media (max-width: 860px) {
+  .wrapper { max-width: 92%; }
+  .title { font-size: 28px; }
+  .row { grid-template-columns: 1fr; } 
+}
+
+.message {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 500;
+  text-align: center;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.success {
+  background-color: #f3e5f5; 
+  color: #6a1b9a;            
+  border: 1px solid #6a1b9a; 
+}
+
+.error {
+  background-color: #ffe6e6;
+  color: #a10000;  
+  border: 1px solid #a10000;
+}

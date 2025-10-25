@@ -1,0 +1,91 @@
+<div class="wrapper">
+  <h2 class="page-title">Announcement</h2>
+
+  <div class="grid">
+    <article class="card" *ngFor="let a of announcements">
+      <!-- Kapak -->
+      <div class="thumb" *ngIf="a.imageUrl; else gradientHeader">
+        <img [src]="a.imageUrl" (error)="onImgError($event)" [alt]="a.title || 'Announcement'" />
+      </div>
+      <ng-template #gradientHeader>
+        <div class="thumb gradient"></div>
+      </ng-template>
+
+      <!-- İçerik -->
+      <div class="meta">
+        <h3 class="name" *ngIf="a.title">{{ a.title }}</h3>
+
+        <p class="muted" *ngIf="a.type">
+          <span class="badge"
+                [class.info]="a.type==='info'"
+                [class.success]="a.type==='success'"
+                [class.warn]="a.type==='warn'">
+            {{ a.type | titlecase }}
+          </span>
+        </p>
+
+        <p class="content" *ngIf="a.content">{{ a.content }}</p>
+
+        <div class="row-actions">
+          <button class="btn update" type="button" (click)="updateAnnouncement(a)">Update</button>
+          <button class="btn danger" type="button" (click)="openDeleteConfirm(a)">Delete</button>
+        </div>
+      </div>
+    </article>
+  </div>
+</div>
+
+<!-- ===== UPDATE MODAL ===== -->
+<div class="backdrop" *ngIf="showModal" (click)="cancelUpdate($event)"></div>
+
+<div class="modal" *ngIf="showModal" role="dialog" aria-modal="true" (click)="cancelUpdate($event)">
+  <div class="modal-card" (click)="$event.stopPropagation()">
+    <h3>Update Announcement</h3>
+
+    <div class="form" *ngIf="editingAnnouncement">
+      <label class="field">
+        <span class="label">Title</span>
+        <input class="control" [(ngModel)]="editingAnnouncement.title" placeholder="Announcement title" />
+      </label>
+
+      <label class="field">
+        <span class="label">Description</span>
+        <input class="control" [(ngModel)]="editingAnnouncement.description" placeholder="Description" />
+      </label>
+
+      <label class="field">
+        <span class="label">Image URL</span>
+        <input class="control" [(ngModel)]="editingAnnouncement['imageurl']" placeholder="./assets/…" />
+      </label>
+    </div>
+
+    <div class="modal-actions">
+      <button class="btn ghost" type="button" (click)="cancelUpdate($event)">Cancel</button>
+      <button class="btn save"  type="button" (click)="saveUpdate($event)">Save</button>
+    </div>
+  </div>
+</div>
+
+   <!-- DELETE MODAL -->
+  <div class="backdrop" *ngIf="showDeleteModal" (click)="cancelDelete($event)"></div>
+
+  <div class="modal" *ngIf="showDeleteModal" role="dialog" aria-modal="true" (click)="cancelDelete($event)">
+    <div class="modal-card" (click)="$event.stopPropagation()">
+      <h3>Delete Announcement</h3>
+
+      <div class="form" *ngIf="deletingAnnouncement">
+        <p class="confirm-text">
+          Are you sure you want to delete
+          <strong>{{ deletingAnnouncement?.title }}</strong>?
+        </p>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn ghost" type="button" (click)="cancelDelete($event)">Cancel</button>
+        <button class="btn danger" type="button" (click)="confirmDelete($event)"
+                [disabled]="busyId === idOf(deletingAnnouncement)">
+          {{ busyId === idOf(deletingAnnouncement) ? 'Deleting…' : 'Delete' }}
+        </button>
+      </div>
+    </div>
+  </div>

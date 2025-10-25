@@ -1,0 +1,12 @@
+D:\ISYAZILIM\MainProject\FlowCRUD\Entities\bin\Release\net9.0\Entities.deps.json
+D:\ISYAZILIM\MainProject\FlowCRUD\Entities\bin\Release\net9.0\Entities.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\Entities\bin\Release\net9.0\Entities.pdb
+D:\ISYAZILIM\MainProject\FlowCRUD\Entities\obj\Release\net9.0\Entities.csproj.AssemblyReference.cache
+D:\ISYAZILIM\MainProject\FlowCRUD\Entities\obj\Release\net9.0\Entities.GeneratedMSBuildEditorConfig.editorconfig
+D:\ISYAZILIM\MainProject\FlowCRUD\Entities\obj\Release\net9.0\Entities.AssemblyInfoInputs.cache
+D:\ISYAZILIM\MainProject\FlowCRUD\Entities\obj\Release\net9.0\Entities.AssemblyInfo.cs
+D:\ISYAZILIM\MainProject\FlowCRUD\Entities\obj\Release\net9.0\Entities.csproj.CoreCompileInputs.cache
+D:\ISYAZILIM\MainProject\FlowCRUD\Entities\obj\Release\net9.0\Entities.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\Entities\obj\Release\net9.0\refint\Entities.dll
+D:\ISYAZILIM\MainProject\FlowCRUD\Entities\obj\Release\net9.0\Entities.pdb
+D:\ISYAZILIM\MainProject\FlowCRUD\Entities\obj\Release\net9.0\ref\Entities.dll
